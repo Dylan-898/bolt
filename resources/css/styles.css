@@ -756,3 +756,13 @@ dialog h2 {
     padding: 16px;
   }
 }
+
+/* Módulo Gestión de Servicios */
+.alert { padding: 10px 14px; border-radius: var(--radius-sm); margin: 0 0 16px; }
+.block { margin-bottom: 16px; }
+.form-card { max-width: 640px; }
+.row-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.filtro { margin-bottom: 16px; }
+fieldset.form-group { border: 0; padding: 0; margin-inline: 0; }
+.form-group .check { display: flex; align-items: center; gap: 8px; font-weight: 400; }
+.form-group .check input { width: auto; }

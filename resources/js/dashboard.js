@@ -500,7 +500,7 @@ function initDashboard() {
 
   $('#btn-logout').addEventListener('click', () => {
     localStorage.removeItem(STORAGE_KEYS.session);
-    location.href = '/';
+    $('#form-logout').submit();
   });
 
   $('#display-username').textContent = session.user;
