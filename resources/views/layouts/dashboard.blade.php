@@ -27,6 +27,7 @@
         <ul id="sidebar-menu">
           @yield('sidebar_items')
           <li><a href="{{ route('solicitudes.index') }}"><span class="ico" aria-hidden="true">🛠️</span><span class="lbl">Gestión de servicios</span></a></li>
+          <li><a href="{{ route('ambientes.index') }}"><span class="ico" aria-hidden="true">🏫</span><span class="lbl">Gestión de ambientes</span></a></li>
         </ul>
       </nav>
     </aside>

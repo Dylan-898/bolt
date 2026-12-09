@@ -29,7 +29,10 @@
             <li><a href="{{ route('dashboard.'.$panel) }}">🏠 Panel</a></li>
           @endif
           <li @class(['active' => request()->routeIs('solicitudes.*')])><a href="{{ route('solicitudes.index') }}">🎫 Solicitudes</a></li>
+          <li @class(['active' => request()->routeIs('ambientes.*')])><a href="{{ route('ambientes.index') }}">🏫 Ambientes</a></li>
+          <li @class(['active' => request()->routeIs('novedades.*')])><a href="{{ route('novedades.index') }}">⚠️ Novedades</a></li>
           @if (auth()->user()->tieneRol('Administrador'))
+            <li @class(['active' => request()->routeIs('reportes.*')])><a href="{{ route('reportes.general') }}">📈 Reporte general</a></li>
             <li @class(['active' => request()->routeIs('servicios.*')])><a href="{{ route('servicios.index') }}">🛠️ Catálogo de servicios</a></li>
           @endif
         </ul>
